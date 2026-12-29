@@ -264,9 +264,26 @@ h1 {
   box-shadow: 0 26px 60px rgba(31, 27, 46, 0.22);
 }
 
-.phone-frame img {
+.phone-frame img,
+.phone-frame video {
+  display: block;
   width: 100%;
+  height: auto;
   border-radius: 21px;
+}
+
+.phone-frame video {
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+  background: #2b2540;
+}
+
+.phone-caption {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--twilight-muted);
 }
 
 .hero-meta {
