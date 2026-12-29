@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#46609E"/>
+      <stop offset="56%" stop-color="#C983A6"/>
+      <stop offset="100%" stop-color="#FFBE94"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#sky)"/>
+  <circle cx="256" cy="236" r="142" fill="#FFF1D6" opacity="0.22"/>
+  <circle cx="256" cy="236" r="96" fill="#FFF1D6" opacity="0.88"/>
+  <!-- Base 3D slab -->
+  <polygon points="96,356 124,334 408,334 380,356" fill="#FFE0C2"/>
+  <polygon points="380,356 408,334 408,402 380,424" fill="#C25D52"/>
+  <rect x="96" y="356" width="284" height="68" fill="#FF7E6B"/>
+  <!-- Mid 3D slab -->
+  <polygon points="124,288 152,266 384,266 356,288" fill="#FFF0C9"/>
+  <polygon points="356,288 384,266 384,334 356,356" fill="#CC9A4D"/>
+  <rect x="124" y="288" width="232" height="68" fill="#FFD180"/>
+  <!-- Top 3D slab -->
+  <polygon points="154,220 182,198 358,198 330,220" fill="#B8F4E3"/>
+  <polygon points="330,220 358,198 358,266 330,288" fill="#46A88E"/>
+  <rect x="154" y="220" width="176" height="68" fill="#7CE0C3"/>
+  <!-- Sliding glowing slab -->
+  <polygon points="184,136 212,114 388,114 360,136" fill="#CBE7FF"/>
+  <polygon points="360,136 388,114 388,182 360,204" fill="#3B82B5"/>
+  <rect x="184" y="136" width="176" height="68" fill="#56BFE6"/>
+  <path d="M256 62 L265 86 L289 95 L265 104 L256 128 L247 104 L223 95 L247 86 Z" fill="#FFF8E1"/>
+</svg>
