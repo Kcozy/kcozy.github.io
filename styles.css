@@ -806,6 +806,10 @@ h1 {
   background: var(--twilight);
   color: var(--twilight-ink);
   border-radius: 18px;
+  margin-bottom: 24px;
+}
+
+.featured-game:last-of-type {
   margin-bottom: 40px;
 }
 
@@ -983,8 +987,218 @@ h1 {
   color: var(--ink-muted);
 }
 
+/* Customization / Shop summary strip (Perfect Stack) */
+.extras-heading {
+  margin: 44px 0 18px;
+  font-size: 1.3rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.mini-spec-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.mini-spec-card {
+  background: var(--paper-soft);
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  padding: 18px 20px;
+}
+
+.mini-spec-card h3 {
+  margin: 0 0 8px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.mini-spec-card p {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: var(--ink-muted);
+}
+
+.mini-spec-card strong {
+  color: var(--ink);
+}
+
+.price-footnote {
+  margin: 22px 0 0;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+  max-width: 72ch;
+}
+
+/* Prism Pour illustrated vial phone screen */
+.vial-phone-screen {
+  aspect-ratio: 9 / 16;
+  border-radius: 21px;
+  padding: 20px 16px 18px;
+  background:
+    radial-gradient(circle at 18% 22%, rgba(252, 199, 153, 0.34) 0%, rgba(252, 199, 153, 0) 58%),
+    radial-gradient(circle at 86% 78%, rgba(117, 214, 204, 0.28) 0%, rgba(117, 214, 204, 0) 60%),
+    linear-gradient(180deg, #faf7f2 0%, #eef2f6 52%, #dce8f2 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: var(--ink);
+}
+
+.vial-ui-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.vial-pill {
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(31, 27, 46, 0.9);
+  color: #ffffff;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.vial-pill-muted {
+  background: rgba(255, 255, 255, 0.85);
+  color: #465066;
+  border: 1px solid rgba(31, 27, 46, 0.08);
+}
+
+.vial-board-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding: 12px 0;
+}
+
+.vial-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  align-items: end;
+  justify-items: center;
+}
+
+.vial {
+  position: relative;
+  width: 52px;
+  padding-top: 14px;
+}
+
+.vial-lifted {
+  transform: translateY(-14px);
+}
+
+.vial-cork {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 12px;
+  border-radius: 3px 3px 2px 2px;
+  background: linear-gradient(180deg, #e2ba90 0%, #c89462 100%);
+  border: 1.5px solid #9d6d42;
+  z-index: 3;
+}
+
+.vial-glass {
+  position: relative;
+  height: 124px;
+  border: 2.5px solid rgba(49, 66, 94, 0.42);
+  border-top-width: 5px;
+  border-top-color: rgba(255, 255, 255, 0.92);
+  border-radius: 5px 5px 26px 26px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.16) 40%, rgba(255, 255, 255, 0.34) 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.7),
+    0 10px 18px rgba(38, 56, 84, 0.14);
+}
+
+.vial-empty {
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.55) 0%, rgba(255, 255, 255, 0.18) 100%);
+}
+
+.vial-layer {
+  width: 100%;
+  height: 25%;
+  background: var(--c);
+  border-top: 3px solid var(--t);
+}
+
+.vial-teal-full {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, #32c8ba 0%, #21b6a8 100%);
+  border-top: 4px solid #62dcd0;
+}
+
+.vial-ui-bottom {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.vial-tool {
+  text-align: center;
+  padding: 7px 4px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.86);
+  border: 1px solid rgba(31, 27, 46, 0.1);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #364156;
+}
+
+/* Prism Pour 12-color palette grid */
+.palette-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.liquid-swatch {
+  background: var(--paper-soft);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.liquid-chip {
+  height: 58px;
+}
+
+.liquid-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 13px;
+}
+
 /* Responsive */
 @media (max-width: 920px) {
+  .palette-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .mini-spec-grid {
+    grid-template-columns: 1fr;
+  }
   .featured-game {
     grid-template-columns: 1fr;
     gap: 28px;
@@ -1093,6 +1307,10 @@ h1 {
 
   .themes-grid {
     grid-template-columns: 1fr;
+  }
+
+  .palette-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .glance-table th,

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Perfect Stack — KCozy</title>
-  <meta name="description" content="Perfect Stack (com.kcozy.perfectstack): one-tap block stacking for Android with soothing F-major music, combo streaks, and six unlockable sky themes.">
+  <meta name="description" content="Perfect Stack (com.kcozy.perfectstack): one-tap block stacking for Android with soothing F-major music, combo streaks, six sky themes, block styles, drop effects, and pre-run boosts.">
   <link rel="icon" type="image/svg+xml" href="../../assets/games/perfect-stack/icon.svg">
   <link rel="apple-touch-icon" href="../../assets/games/perfect-stack/icon-512.png">
   <link rel="stylesheet" href="../../styles.css">
@@ -34,7 +34,7 @@
             <p class="eyebrow">Android &middot; One-Tap Arcade &middot; Game 01</p>
             <h1>Perfect Stack</h1>
             <p class="lead">Tap anywhere to drop a sliding block onto the tower. Overhangs slice away and fall into the clouds. Land three centered drops in a row to widen your platform and climb past your best line.</p>
-            <p class="status-note">Built in Godot 4 for Android. Playable offline with optional rewarded ads to continue a run. Preparing for Google Play closed testing.</p>
+            <p class="status-note">Built in Godot 4 for Android. Playable offline with optional rewarded ads and optional Google Play Billing upgrades. Preparing for Google Play closed testing.</p>
             <div class="actions">
               <a class="btn-primary" href="#details">Game details</a>
               <a class="text-link" href="./privacy.html">Read the privacy policy</a>
@@ -95,23 +95,23 @@
           <ul class="spec-list">
             <li>
               <span class="spec-label">Loop</span>
-              <span class="spec-value">Drop cleanly for pentatonic combo chimes. Every third consecutive perfect widens the active block back up.</span>
+              <span class="spec-value">Drop cleanly for pentatonic combo chimes. Every third consecutive perfect widens the active block back up, with an optional coin revive (500 coins, doubling per repeat in the same run).</span>
             </li>
             <li>
               <span class="spec-label">Audio</span>
-              <span class="spec-value">Looping 60 BPM F-major ambient soundtrack with separate SFX and music sliders, plus quick toggles inside Pause.</span>
+              <span class="spec-value">Looping 60 BPM F-major ambient soundtrack with limiter-protected buses, music ducking, separate SFX and music sliders, and quick toggles inside Pause.</span>
             </li>
             <li>
               <span class="spec-label">Best line</span>
               <span class="spec-value">Your high score renders right inside the tower as a dashed marker so you can feel each record as you climb.</span>
             </li>
             <li>
-              <span class="spec-label">Ads</span>
-              <span class="spec-value">Optional rewarded video to continue once per run, plus paced interstitials between sessions — never mid-drop.</span>
+              <span class="spec-label">Ads &amp; Shop</span>
+              <span class="spec-value">Optional rewarded video for CONTINUE, 2&times; coins, and +25 free coins (5/day), plus paced interstitials between sessions &mdash; never mid-drop. Optional Play Billing unlocks: Remove Ads and Starter Bundle.</span>
             </li>
             <li>
               <span class="spec-label">Comfort</span>
-              <span class="spec-value">Haptics toggle, Reduced Motion option, high-contrast UI states, and local save data with one-tap reset in Settings.</span>
+              <span class="spec-value">Haptics toggle, Reduced Motion option, high-contrast UI states, backup-safe local saves, and Reset Progress that preserves paid entitlements.</span>
             </li>
           </ul>
         </div>
@@ -122,7 +122,7 @@
       <div class="wrap">
         <div class="section-heading">
           <h2>Six sky themes</h2>
-          <p>Unlocked purely with coins earned from runs and daily streaks. No real-money paywalls.</p>
+          <p>Unlocked with coins earned from runs and daily streaks, or unlocked together via the optional Starter Bundle.</p>
         </div>
         <div class="themes-grid">
           <article class="theme-swatch">
@@ -227,6 +227,27 @@
             </div>
           </article>
         </div>
+
+        <h3 class="extras-heading">Styles, effects, boosts &amp; optional upgrades</h3>
+        <div class="mini-spec-grid">
+          <div class="mini-spec-card">
+            <h3>7 Block Styles (coins)</h3>
+            <p><strong>Matte</strong> (Included), <strong>Candy Gloss</strong> (180), <strong>Frosted Glass</strong> (220), <strong>Blueprint</strong> (260), <strong>Marble</strong> (320), <strong>Brushed Gold</strong> (380), and <strong>Neon Edge</strong> (450).</p>
+          </div>
+          <div class="mini-spec-card">
+            <h3>6 Perfect Drop Effects (coins)</h3>
+            <p><strong>Classic Ring</strong> (Included), <strong>Double Ripple</strong> (180), <strong>Gold Sparks</strong> (220), <strong>Confetti</strong> (260), <strong>Starburst</strong> (320), and <strong>Prism Glow</strong> (420).</p>
+          </div>
+          <div class="mini-spec-card">
+            <h3>3 Pre-Run Boosts (coins)</h3>
+            <p><strong>Golden Shield</strong> (120 &mdash; saves one miss), <strong>Sweet Magnet</strong> (100 &mdash; wider PERFECT zone), and <strong>Slow Start</strong> (80 &mdash; calmer speed for 12 floors). Consumed only when a run starts.</p>
+          </div>
+          <div class="mini-spec-card">
+            <h3>Optional In-App Purchases</h3>
+            <p><strong>Remove Ads</strong> ($1.99 base &mdash; removes forced interstitials; optional rewarded ads stay) and <strong>Starter Bundle</strong> ($3.99 base &mdash; all 6 themes, 500 coins once, and Remove Ads).</p>
+          </div>
+        </div>
+        <p class="price-footnote">Prices shown above are base USD fallbacks; Google Play displays your local currency at checkout. Paid entitlements survive <strong>Settings &rarr; Reset Progress</strong>.</p>
       </div>
     </section>
 
@@ -235,7 +256,7 @@
         <div class="studio-split">
           <div>
             <h2>More from KCozy</h2>
-            <p>Perfect Stack is the first title from KCozy. Browse the full studio lineup or read the privacy policy for this app before testing.</p>
+            <p>Perfect Stack is the first title from KCozy, built on the same Godot 4 mobile standards as <a href="../prism-pour/">Prism Pour</a>. Browse the studio lineup or read the privacy policy before testing.</p>
           </div>
           <div class="contact-block">
             <p class="contact-label">Support &amp; feedback</p>
@@ -252,6 +273,7 @@
       <span>&copy; 2026 KCozy</span>
       <div class="footer-links">
         <a href="../../index.html">KCozy Home</a>
+        <a href="../prism-pour/">Prism Pour</a>
         <a href="./privacy.html">Privacy Policy</a>
         <a href="../../app-ads.txt">app-ads.txt</a>
         <a href="mailto:kcozy0911@gmail.com">kcozy0911@gmail.com</a>

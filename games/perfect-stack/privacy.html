@@ -34,7 +34,7 @@
         <div class="doc-meta">
           <span>App: <strong>Perfect Stack</strong> (<code>com.kcozy.perfectstack</code>)</span>
           <span>Developer: <strong>KCozy</strong></span>
-          <span>Updated: December 29, 2026</span>
+          <span>Updated: December 30, 2026</span>
         </div>
       </div>
     </div>
@@ -46,6 +46,7 @@
           <li><a href="#summary">At a glance</a></li>
           <li><a href="#local">Stored locally</a></li>
           <li><a href="#admob">Google AdMob</a></li>
+          <li><a href="#billing">In-app purchases</a></li>
           <li><a href="#choices">Your choices</a></li>
           <li><a href="#children">Children</a></li>
           <li><a href="#changes">Updates</a></li>
@@ -72,6 +73,10 @@
                 <td>Processed by Google AdMob when ads load or display.</td>
               </tr>
               <tr>
+                <th>In-app purchases</th>
+                <td>Optional purchases are processed by Google Play Billing. KCozy never sees or stores payment details.</td>
+              </tr>
+              <tr>
                 <th>Support emails</th>
                 <td>Used only to reply if you contact <a href="mailto:kcozy0911@gmail.com">kcozy0911@gmail.com</a>.</td>
               </tr>
@@ -81,12 +86,12 @@
 
         <section id="local">
           <h2>Information stored locally</h2>
-          <p>Your high score, coin balance, unlocked sky themes, daily streak, and audio or accessibility preferences are saved inside app storage on your Android device. KCozy does not upload or read this save file remotely.</p>
+          <p>Your high score, coin balance, unlocked sky themes, block styles, drop effects, pre-run boost counts, daily streak, audio or accessibility preferences, and purchase entitlement flags are saved inside app storage on your Android device. KCozy does not upload or read this save file remotely.</p>
         </section>
 
         <section id="admob">
           <h2>Advertising (Google AdMob)</h2>
-          <p>Perfect Stack integrates <strong>Google AdMob</strong> to show optional rewarded video ads (for continuing a run) and occasional interstitial ads between runs. When online, Google AdMob and its ad partners may collect and process:</p>
+          <p>Perfect Stack integrates <strong>Google AdMob</strong> to show optional rewarded video ads (to continue a run, double run coins, or claim +25 free coins up to 5 times per day) and occasional interstitial ads between runs (disabled permanently once Remove Ads or the Starter Bundle is owned). When online, Google AdMob and its ad partners may collect and process:</p>
           <ul>
             <li>Device or other identifiers, such as the Android Advertising ID</li>
             <li>Approximate location inferred from IP address</li>
@@ -96,12 +101,23 @@
           <p>To learn how Google processes advertising data, see <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Advertising Technologies</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
         </section>
 
+        <section id="billing">
+          <h2>In-app purchases (Google Play Billing)</h2>
+          <p>Optional purchases in Perfect Stack &mdash; <strong>Remove Ads</strong> (<code>remove_ads</code>) and <strong>Starter Bundle</strong> (<code>starter_bundle</code>) &mdash; are processed exclusively by <strong>Google Play Billing</strong>.</p>
+          <ul>
+            <li>KCozy does not receive, store, or process your credit card number, billing address, or payment account details.</li>
+            <li>Google Play shares purchase status and tokens with the app solely to unlock, acknowledge, or restore your items.</li>
+            <li>Non-consumable entitlements remain linked to your Google Play account and survive reinstalling the app or resetting progress.</li>
+          </ul>
+          <p>See the <a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&amp;ldt=privacynotice" target="_blank" rel="noopener">Google Payments Privacy Notice</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> for details.</p>
+        </section>
+
         <section id="choices">
           <h2>Consent and your choices</h2>
           <ul>
-            <li>Where required by law (such as in the EEA and UK), Perfect Stack shows Google&rsquo;s User Messaging Platform (UMP) consent form before requesting ads.</li>
+            <li>Where required by law (such as in the EEA and UK), Perfect Stack shows Google&rsquo;s User Messaging Platform (UMP) consent form before requesting ads, and exposes <strong>Settings &rarr; Privacy Choices</strong> to review consent.</li>
             <li>You can reset or limit your Android Advertising ID at any time under <strong>Android Settings &rarr; Privacy &rarr; Ads</strong>.</li>
-            <li>You can erase all locally saved progress inside the game under <strong>Settings &rarr; Reset Progress</strong>, or by uninstalling the app.</li>
+            <li>You can erase local progress inside the game under <strong>Settings &rarr; Reset Progress</strong>; paid entitlements (Remove Ads and Starter Bundle) are preserved. You can remove all app data by uninstalling the app.</li>
           </ul>
         </section>
 
